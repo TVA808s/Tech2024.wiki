@@ -4,9 +4,9 @@
 
 [Трубицын В.](https://github.com/TVA808s)
 
-[Комисарова А.](ууу)
+[Комисарова А.](https://github.com/fizikova)
 
-[Романов С.](ааа)
+[Романов С.](https://github.com/bubuns)
 
 [Кожемякин Д.](шшш)
 
