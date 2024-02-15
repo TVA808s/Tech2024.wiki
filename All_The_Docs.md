@@ -1,3 +1,6 @@
+![docs meme](https://ruanekdot.ru/2/3/timlid.jpg)
+
+
 ## _Документация_
 ### Диаграмма классов сервер
 
