@@ -1,4 +1,4 @@
-
+![work meme](https://telegra.ph/file/5b30c423e7603e68591dd.jpg)
 ## _Ход работы:_
 ### 01.02.24 - 07.02.24
 
