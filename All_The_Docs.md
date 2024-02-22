@@ -10,4 +10,4 @@
 -
 ### Диаграмма прецедентов использования
 
--
+[UseCase](https://github.com/TVA808s/Tech2024/blob/Documents/UseCase.drawio)
